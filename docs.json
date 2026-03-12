@@ -1,0 +1,97 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "NoBadFonts",
+  "theme": "willow",
+  "colors": {
+    "primary": "#040404",
+    "light": "#fcfcfc",
+    "dark": "#7c7c7c"
+  },
+  "logo": {
+    "light": "https://media.brand.dev/129651fa-f21b-4a0d-9fcd-15b150fdc465.png",
+    "dark": "https://media.brand.dev/129651fa-f21b-4a0d-9fcd-15b150fdc465.png"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/Bismay-exe/nobadfonts"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/Bismay-exe/nobadfonts"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "quickstart"]
+          },
+          {
+            "group": "Platform Features",
+            "pages": [
+              "features/font-catalog",
+              "features/font-tester",
+              "features/font-pairing",
+              "features/upload-system",
+              "features/mobile-apps",
+              "features/community",
+              "features/pricing"
+            ]
+          },
+          {
+            "group": "For Developers",
+            "pages": [
+              "developers/setup",
+              "developers/database-schema",
+              "developers/authentication",
+              "developers/contributing"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "CLI Reference",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": ["cli/installation", "cli/quickstart"]
+          },
+          {
+            "group": "Commands",
+            "pages": [
+              "cli/commands/add",
+              "cli/commands/download",
+              "cli/commands/list"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": ["cli/configuration", "cli/troubleshooting"]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Core Concepts",
+            "pages": ["api/overview", "api/authentication"]
+          },
+          {
+            "group": "Resources",
+            "pages": [
+              "api/fonts",
+              "api/font-variants",
+              "api/profiles"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
